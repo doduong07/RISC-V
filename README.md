@@ -1,16 +1,6 @@
 # RISC-V Assembly Mini-Projects (IT3280E)
 
-Course projects for **IT3280E – Assembly Language and Computer Architecture Lab** at **Hanoi University of Science and Technology (HUST)**, implemented in 32-bit RISC-V Assembly (`RV32IM` + User-Level Interrupts `N`) for the **RARS 1.6** simulator.
-
-## Student Information
-
-| Field | Details |
-| :--- | :--- |
-| **Student Name** | Đỗ Nguyễn Hải Dương |
-| **Student ID** | `202516984` |
-| **Class Code** | `171248` |
-| **Course** | `IT3280E` – Assembly Language and Computer Architecture Lab |
-| **Simulator / ISA** | [RARS v1.6](https://github.com/TheThirdOne/rars) (`RV32IM` + User-Level Trap Extension) |
+Course projects for **IT3280E – Assembly Language and Computer Architecture Lab**, implemented in 32-bit RISC-V Assembly (`RV32IM` + User-Level Interrupts `N`) for the [RARS v1.6](https://github.com/TheThirdOne/rars) simulator.
 
 ---
 
